@@ -1,2 +1,2 @@
 created file for file1`:wq!
-
+s if fle for file2 also.
