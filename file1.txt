@@ -1,2 +1,3 @@
-created file for file1`:wq!
-s if fle for file2 also.
+created file for file1`:wq
+This is for file2 line
+this if for file3 line!
